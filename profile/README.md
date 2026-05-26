@@ -9,7 +9,7 @@
 | 🔓 **[trae-db-decrypt](https://github.com/oh-my-trae/trae-db-decrypt)** | Trae CN SQLCipher 4 数据库解密 + Token 分析 | Python | ✅ 可用 |
 | 💾 **[trae-to-claude-mem](https://github.com/oh-my-trae/trae-to-claude-mem)** | 将 Trae 聊天记录批量导入 Claude-Mem | Python | ✅ 可用 |
 | 🛠️ **[trae-unlock](https://github.com/oh-my-trae/trae-unlock)** | Trae IDE 源码定制框架（自动确认/续接/绕过） | PowerShell / JS | ✅ v4 已验证 |
-| 🤖 **[trae-solo-unlock](https://github.com/oh-my-trae/trae-solo-unlock)** | TRAE SOLO CN 魔改 — Gateway + MCP Tools | TypeScript / Go / Node | 🚧 开发中 |
+| 🤖 **[trae-solo-unlock](https://github.com/oh-my-trae/trae-solo-unlock)** | TRAE SOLO CN 魔改 — Gateway + MCP Tools | TypeScript / Go / Node | 🚧 实验性 |
 
 ## 🔄 数据流
 
